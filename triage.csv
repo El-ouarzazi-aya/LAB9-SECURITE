@@ -1,0 +1,9 @@
+ID,Composant,Vulnérabilité,Confiance,Sévérité,Impact,Recommandation,Statut
+V1,PostLogin,Activité exportée sans permission,Élevée,Critique,Contournement d'authentification,Définir exported=false,À corriger
+V2,DoTransfer,Activité exportée sans permission,Élevée,Critique,Virement bancaire non autorisé,Définir exported=false,À corriger
+V3,ChangePassword,Activité exportée sans permission,Élevée,Critique,Modification de mot de passe sans auth,Définir exported=false,À corriger
+V4,TrackUserContentProvider,Read/Write Permission null,Élevée,Critique,Accès et modification des données utilisateurs,Ajouter permission de niveau signature,À corriger
+V5,App (manifeste),debuggable=true,Élevée,Élevée,Accès mémoire et extraction de secrets via ADB,Supprimer debuggable=true en production,À corriger
+V6,ViewStatement,Activité exportée sans permission,Élevée,Élevée,Fuite des données bancaires,Définir exported=false,À corriger
+V7,MyBroadCastReceiver,Receiver exporté sans permission,Élevée,Élevée,Déclenchement d'actions SMS non autorisées,Ajouter permission + validation d'intent,À corriger
+V8,App (manifeste),allowBackup=true,Élevée,Moyenne,Extraction des données via adb backup,Définir allowBackup=false,À corriger
